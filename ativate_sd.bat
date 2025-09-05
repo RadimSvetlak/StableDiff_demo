@@ -1,0 +1,1 @@
+"sd\sd_env\Scripts\activate.bat"
